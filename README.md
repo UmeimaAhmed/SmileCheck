@@ -21,14 +21,76 @@ The assessment score is educational only. It is not a diagnosis, validated clini
 - `tests/test_api.py`: API tests
 - `omarchy-plugin/`: desktop launcher integration scripts and documentation
 
+## Run on macOS (clone from GitHub)
+
+These instructions download the project directly from GitHub using Terminal.
+
+1. Open **Terminal**. You can press **Command (⌘) + Space**, type `Terminal`, and press **Enter**.
+2. Check that Git is installed:
+   ```bash
+   git --version
+   ```
+   If macOS offers to install Command Line Developer Tools, choose **Install** and wait for it to finish. Then run `git --version` again.
+3. Clone the repository. Copy and run this command exactly:
+   ```bash
+   git clone https://github.com/UmeimaAhmed/SmileCheck.git
+   ```
+   Do not enter the URL on its own; it must follow the `git clone` command.
+4. Move into the downloaded project folder:
+   ```bash
+   cd SmileCheck
+   ```
+5. Check that the project files are present:
+   ```bash
+   ls
+   ```
+   You should see files such as `main.py`, `requirements.txt`, and the `static`, `data`, and `tests` folders.
+6. Check that Python 3 is available:
+   ```bash
+   python3 --version
+   ```
+   Use Python 3.10 or newer.
+7. Create and activate a virtual environment:
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+8. Install the project dependencies:
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
+9. Start the SmileCheck server:
+   ```bash
+   python -m uvicorn main:app --reload
+   ```
+10. Open your browser and visit **http://127.0.0.1:8000**.
+
+Keep Terminal open while using the app. To stop the server, return to Terminal and press **Control + C**.
+
+### Check that it is working
+- Website: http://127.0.0.1:8000
+- API health: http://127.0.0.1:8000/api/health
+- API documentation: http://127.0.0.1:8000/docs
+- Dashboard data: http://127.0.0.1:8000/api/stats
+
+### Get later updates
+After the first clone, open Terminal and run:
+```bash
+cd SmileCheck
+git pull
+```
+If you open a new Terminal window, first use `cd SmileCheck` to enter the project folder. If you have an active server, stop it with **Control + C** before updating.
+
 ## Run on ChromeOS
 1. Enable Settings → Advanced → Developers → Linux development environment.
 2. Open Linux Terminal and enter the extracted project directory.
 3. Run:
-   `python3 -m venv .venv`
-   `source .venv/bin/activate`
-   `python -m pip install -r requirements.txt`
-   `python -m uvicorn main:app --host 0.0.0.0 --port 8000`
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   python -m pip install -r requirements.txt
+   python -m uvicorn main:app --host 0.0.0.0 --port 8000
+   ```
 4. Open http://localhost:8000 in Chrome.
 
 ## Verify
