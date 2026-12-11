@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SmileCheck | Oral Health</title><link rel="stylesheet" href="/static/style.css">
 <script src="https://d3js.org/d3.v7.min.js"></script></head><body>
-<header><div class="logo">S</div><div><b>SmileCheck</b><small>Oral health awareness</small></div><nav><a href="#assessment">Assessment</a><a href="#dashboard">Statistics</a><a href="#about">About</a></nav></header>
+<header><div class="logo">S</div><div><b>SmileCheck</b><small>Oral health awareness</small></div><nav><a href="#assessment">Assessment</a><a href="#dashboard">Statistics</a></nav></header>
 <main><section class="hero"><small>DIGITAL HEALTH • ORAL HEALTH AWARENESS</small><h1>Small habits.<br><i>Healthier smiles.</i></h1>
 <p>Explore your oral-health habits, receive educational feedback, and view sample population patterns.</p><a class="button" href="#assessment">Start assessment →</a><p class="note">Educational tool only · Not a medical diagnosis</p></section>
 <section id="assessment" class="section"><div class="assessment-intro"><small>01 / YOUR INPUT</small><h2>Oral health self-assessment</h2><p>Please select the option that best describes your oral-health habits and symptoms. Your responses are processed to provide educational feedback.</p><p>1. Complete the questions<br>2. Submit your responses<br>3. Review your educational feedback</p></div>
@@ -17,6 +17,5 @@
 <section id="dashboard" class="dashboard"><small>02 / POPULATION VIEW</small><h2>Explore the data</h2><p>Interactive summaries from a simulated teaching dataset.</p>
 <div class="warning">SIMULATED DATA — fictional examples for demonstrating the application. Not real prevalence estimates.</div>
 <div id="metrics" class="metrics"></div><div class="charts"><article><h3>Reported caries by age group</h3><div id="age-chart"></div></article><article><h3>Reported caries by sugar intake</h3><div id="sugar-chart"></div></article></div>
-<p class="note">Synthetic records only. These charts do not establish causation or describe a real population.</p></section>
-<section id="about" class="section about"><div><small>03 / HOW IT WORKS</small><h2>From input to insight</h2></div><div class="architecture"><article><b>INPUT</b><h3>HTML form</h3><p>User enters self-reported information.</p></article><strong>→</strong><article><b>INFERENCE</b><h3>Python + FastAPI</h3><p>Rules classify answers and return feedback.</p></article><strong>→</strong><article><b>OUTPUT</b><h3>JavaScript + D3</h3><p>Results and interactive population charts.</p></article></div><p class="note">Individual assessment answers are not stored. Dashboard uses a separate synthetic CSV file.</p></section></main>
+<p class="note">Synthetic records only. These charts do not establish causation or describe a real population.</p></section></main>
 <footer>SmileCheck · Student digital health prototype · For education and demonstration</footer><script src="/static/app.js"></script></body></html>
