@@ -12,7 +12,7 @@ app = FastAPI(title="SmileCheck API", description="Educational oral-health asses
 app.mount("/static", StaticFiles(directory=ROOT / "static"), name="static")
 
 class AssessmentInput(BaseModel):
-    age_group: Literal["18-24", "25-34", "35-44", "45-54", "55+"]
+    age_group: Literal["6 months to 6 years", "6 years to 12 years", "12 to 18 years", "18-24", "25-34", "35-44", "45-54", "55+"]
     brushing: Literal["twice_or_more", "once", "less_than_once"]
     sugar: Literal["low", "moderate", "high"]
     dental_visit: Literal["within_6_months", "6_to_12_months", "over_12_months", "never"]
