@@ -70,7 +70,7 @@ def stats():
     gum = sum(r["gum_bleeding"] == "yes" for r in rows)
     recent = sum(r["dental_visit"] == "within_6_months" for r in rows)
     age_data = []
-    for group in ["18-24", "25-34", "35-44", "45-54", "55+"]:
+    for group in ["6 months to 6 years", "6 years to 12 years", "12 to 18 years", "18-24", "25-34", "35-44", "45-54", "55+"]:
         subset = [r for r in rows if r["age_group"] == group]
         affected = sum(r["reported_caries"] == "yes" for r in subset)
         age_data.append({"age_group": group, "caries_percent": round(affected / len(subset) * 100, 1) if subset else 0, "sample_size": len(subset)})
