@@ -1,56 +1,44 @@
-# SmileCheck — FastAPI digital health prototype
+# SmileCheck — Digital Oral Health Prototype
 
-A small educational oral-health web application demonstrating an input → inference → output architecture.
+SmileCheck is a browser-based educational digital-health prototype demonstrating an input → inference → output/visualisation workflow.
 
-## Scope and safety
-- The questionnaire returns a transparent, rule-based educational indicator.
-- It is not a clinically validated risk score, diagnosis, or substitute for dental care.
-- The dashboard uses fictional synthetic records. Do not present its percentages as real epidemiological estimates.
-- Individual questionnaire responses are processed in memory and are not saved to a database.
+## Features
+- HTML/CSS/JavaScript oral-health questionnaire.
+- FastAPI backend with validated JSON input.
+- Transparent Python rule-based educational classification.
+- Prevention suggestions and safety disclaimer.
+- Dashboard endpoint reading the included 300-row synthetic CSV.
+- D3.js charts for synthetic population summaries.
+- Automated API tests.
 
-## Included
-- static/index.html: frontend questionnaire and dashboard.
-- static/style.css: responsive styling.
-- static/app.js: browser API calls and D3 charts.
-- main.py: FastAPI endpoints, validation, classification and summary statistics.
-- data/sample_population.csv: synthetic sample records.
-- tests/test_api.py: basic API tests.
-- install_plugin.sh and run-smilecheck.sh: Omarchy/Linux launcher integration starter.
+## Important limitations
+The assessment score is educational only. It is not a diagnosis, validated clinical prediction, or substitute for dental care. The included CSV is fictional synthetic data; percentages must not be presented as real population prevalence. Individual questionnaire answers are not saved by this prototype.
 
-## Run without VS Code or Omarchy
-Requires Python 3.10 or newer.
+## Project structure
+- `main.py`: FastAPI endpoints and inference rules
+- `static/`: HTML, CSS and JavaScript frontend
+- `data/sample_population.csv`: synthetic dashboard dataset
+- `tests/test_api.py`: API tests
+- `omarchy-plugin/`: desktop launcher integration scripts and documentation
 
-### Windows
-1. Extract the ZIP.
-2. Open the extracted folder in File Explorer.
-3. Click the address bar, type cmd, and press Enter.
-4. Run: py -m venv .venv
-5. Run: .venv\Scripts\activate
-6. Run: py -m pip install -r requirements.txt
-7. Run: py -m uvicorn main:app --reload
-8. Open http://127.0.0.1:8000
+## Run on ChromeOS
+1. Enable Settings → Advanced → Developers → Linux development environment.
+2. Open Linux Terminal and enter the extracted project directory.
+3. Run:
+   `python3 -m venv .venv`
+   `source .venv/bin/activate`
+   `python -m pip install -r requirements.txt`
+   `python -m uvicorn main:app --host 0.0.0.0 --port 8000`
+4. Open http://localhost:8000 in Chrome.
 
-### macOS, Linux or Chromebook Linux
-1. python3 -m venv .venv
-2. source .venv/bin/activate
-3. python -m pip install -r requirements.txt
-4. python -m uvicorn main:app --reload
-5. Open http://127.0.0.1:8000
-
-## API checks
-- http://127.0.0.1:8000/api/health
-- http://127.0.0.1:8000/docs
-- http://127.0.0.1:8000/api/stats
-
-D3.js loads from its public CDN, so charts need internet access.
+## Verify
+- Website: http://localhost:8000
+- API health: http://localhost:8000/api/health
+- API docs: http://localhost:8000/docs
+- Dashboard JSON: http://localhost:8000/api/stats
 
 ## Architecture
-1. Browser collects answers in an HTML form.
-2. JavaScript sends JSON to POST /api/assess.
-3. FastAPI validates input with Pydantic.
-4. Python rules return an educational category and suggestions.
-5. JavaScript displays the result.
-6. Dashboard JavaScript requests synthetic aggregates from GET /api/stats and draws D3 charts.
+Browser form → JavaScript POST /api/assess → FastAPI/Pydantic validation → Python rule classification → result rendered in browser. Dashboard JavaScript requests /api/stats; FastAPI reads data/sample_population.csv; D3.js draws charts.
 
-## Omarchy launcher
-On a compatible Omarchy/Linux system, create .venv and install requirements first, then run bash install_plugin.sh. Search for SmileCheck Oral Health in the application launcher. Remove it with bash install_plugin.sh --uninstall. Check any additional instructor-specific Tryomarchy packaging requirements.
+## Omarchy packaging
+The `omarchy-plugin/` directory contains a standard per-user XDG desktop launcher integration. It is not verified as a native Tryomarchy plugin-manager package. Test it on the target Omarchy installation and confirm any course-specific plugin manifest requirements before submission.
