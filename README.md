@@ -1,4 +1,4 @@
-# SmileCheck — Digital Oral Health Prototype
+# SmileCheck Your Digital Oral Health Prototype
 
 SmileCheck is a browser-based educational digital-health prototype demonstrating an input → inference → output/visualisation workflow.
 
