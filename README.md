@@ -21,7 +21,7 @@ The assessment score is educational only. It is not a diagnosis, validated clini
 - `tests/test_api.py`: API tests
 - `omarchy-plugin/`: desktop launcher integration scripts and documentation
 
-## Run on Windows (clone from GitHub)
+## Run on Windows 
 
 These instructions use **Windows PowerShell** and download the project directly from GitHub.
 
@@ -98,7 +98,7 @@ If the server is running, stop it with **Ctrl + C** before updating. Then activa
 python -m uvicorn main:app --reload
 ```
 
-## Run on macOS (clone from GitHub)
+## Run on macOS 
 
 These instructions use Terminal.
 
