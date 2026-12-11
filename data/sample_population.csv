@@ -1,301 +1,301 @@
 record_id,age_group,sugar,dental_visit,reported_caries,gum_bleeding
-SC001,45-54,low,within_6_months,yes,yes
-SC002,25-34,low,within_6_months,yes,no
-SC003,25-34,low,within_6_months,no,no
-SC004,55+,low,within_6_months,no,no
-SC005,35-44,low,within_6_months,no,no
-SC006,35-44,low,within_6_months,no,yes
-SC007,18-24,high,within_6_months,no,no
-SC008,45-54,high,within_6_months,yes,no
-SC009,45-54,high,within_6_months,yes,no
-SC010,25-34,high,within_6_months,yes,no
-SC011,55+,high,6_to_12_months,yes,no
-SC012,55+,high,6_to_12_months,yes,yes
-SC013,35-44,high,6_to_12_months,no,no
-SC014,18-24,moderate,6_to_12_months,no,no
-SC015,18-24,moderate,6_to_12_months,no,no
-SC016,45-54,moderate,6_to_12_months,yes,no
-SC017,25-34,moderate,6_to_12_months,yes,no
-SC018,25-34,moderate,6_to_12_months,yes,yes
-SC019,55+,moderate,6_to_12_months,no,no
-SC020,35-44,moderate,6_to_12_months,no,no
-SC021,35-44,low,6_to_12_months,no,no
-SC022,18-24,low,over_12_months,no,no
-SC023,45-54,low,over_12_months,no,no
-SC024,45-54,low,over_12_months,yes,yes
-SC025,25-34,low,over_12_months,yes,yes
-SC026,55+,low,over_12_months,no,no
-SC027,55+,low,over_12_months,no,no
-SC028,35-44,high,over_12_months,no,no
-SC029,18-24,high,over_12_months,no,no
-SC030,18-24,high,over_12_months,no,yes
-SC031,45-54,high,over_12_months,yes,yes
-SC032,25-34,high,over_12_months,yes,no
-SC033,25-34,high,never,yes,no
-SC034,55+,high,never,yes,no
-SC035,35-44,moderate,never,no,no
-SC036,35-44,moderate,never,no,yes
-SC037,18-24,moderate,never,no,yes
-SC038,45-54,moderate,never,no,no
-SC039,45-54,moderate,never,yes,no
-SC040,25-34,moderate,never,yes,no
-SC041,55+,moderate,never,yes,no
-SC042,55+,low,never,no,yes
-SC043,35-44,low,never,no,yes
-SC044,18-24,low,within_6_months,no,no
-SC045,18-24,low,within_6_months,no,no
-SC046,45-54,low,within_6_months,no,no
-SC047,25-34,low,within_6_months,yes,no
-SC048,25-34,low,within_6_months,yes,yes
-SC049,55+,high,within_6_months,yes,no
-SC050,35-44,high,within_6_months,yes,no
-SC051,35-44,high,within_6_months,no,no
-SC052,18-24,high,within_6_months,no,no
-SC053,45-54,high,within_6_months,no,yes
-SC054,45-54,high,within_6_months,yes,yes
-SC055,25-34,high,6_to_12_months,yes,no
-SC056,55+,moderate,6_to_12_months,yes,no
-SC057,55+,moderate,6_to_12_months,yes,no
-SC058,35-44,moderate,6_to_12_months,no,no
-SC059,18-24,moderate,6_to_12_months,no,yes
-SC060,18-24,moderate,6_to_12_months,no,no
-SC061,45-54,moderate,6_to_12_months,no,no
-SC062,25-34,moderate,6_to_12_months,yes,no
-SC063,25-34,low,6_to_12_months,yes,no
-SC064,55+,low,6_to_12_months,no,no
-SC065,35-44,low,6_to_12_months,no,yes
-SC066,35-44,low,over_12_months,no,yes
-SC067,18-24,low,over_12_months,no,no
-SC068,45-54,low,over_12_months,no,no
-SC069,45-54,low,over_12_months,no,no
-SC070,25-34,high,over_12_months,yes,no
-SC071,55+,high,over_12_months,yes,yes
-SC072,55+,high,over_12_months,yes,yes
-SC073,35-44,high,over_12_months,yes,no
-SC074,18-24,high,over_12_months,no,no
-SC075,18-24,high,over_12_months,no,no
-SC076,45-54,high,over_12_months,no,no
-SC077,25-34,moderate,never,yes,yes
-SC078,25-34,moderate,never,yes,yes
-SC079,55+,moderate,never,yes,no
-SC080,35-44,moderate,never,yes,no
-SC081,35-44,moderate,never,no,no
-SC082,18-24,moderate,never,no,no
-SC083,45-54,moderate,never,no,yes
-SC084,45-54,low,never,no,yes
-SC085,25-34,low,never,yes,no
-SC086,55+,low,never,yes,no
-SC087,55+,low,never,no,no
-SC088,35-44,low,within_6_months,no,no
-SC089,18-24,low,within_6_months,no,yes
-SC090,18-24,low,within_6_months,no,no
-SC091,45-54,high,within_6_months,no,no
-SC092,25-34,high,within_6_months,no,no
-SC093,25-34,high,within_6_months,yes,no
-SC094,55+,high,within_6_months,yes,no
-SC095,35-44,high,within_6_months,yes,yes
-SC096,35-44,high,within_6_months,yes,no
-SC097,18-24,high,within_6_months,no,no
-SC098,45-54,moderate,within_6_months,no,no
-SC099,45-54,moderate,6_to_12_months,no,no
-SC100,25-34,moderate,6_to_12_months,yes,yes
-SC101,55+,moderate,6_to_12_months,yes,yes
-SC102,55+,moderate,6_to_12_months,yes,no
-SC103,35-44,moderate,6_to_12_months,yes,no
-SC104,18-24,moderate,6_to_12_months,no,no
-SC105,18-24,low,6_to_12_months,no,no
-SC106,45-54,low,6_to_12_months,no,yes
-SC107,25-34,low,6_to_12_months,no,no
-SC108,25-34,low,6_to_12_months,yes,no
-SC109,55+,low,6_to_12_months,yes,no
-SC110,35-44,low,over_12_months,no,no
-SC111,35-44,low,over_12_months,no,no
-SC112,18-24,high,over_12_months,yes,yes
-SC113,45-54,high,over_12_months,no,yes
-SC114,45-54,high,over_12_months,no,no
-SC115,25-34,high,over_12_months,no,no
-SC116,55+,high,over_12_months,yes,no
-SC117,55+,high,over_12_months,yes,no
-SC118,35-44,high,over_12_months,yes,yes
-SC119,18-24,moderate,over_12_months,no,yes
-SC120,18-24,moderate,over_12_months,no,no
-SC121,45-54,moderate,never,no,no
-SC122,25-34,moderate,never,no,no
-SC123,25-34,moderate,never,no,no
-SC124,55+,moderate,never,yes,yes
-SC125,35-44,moderate,never,yes,yes
-SC126,35-44,low,never,no,no
-SC127,18-24,low,never,no,no
-SC128,45-54,low,never,no,no
-SC129,45-54,low,never,no,no
-SC130,25-34,low,never,no,yes
-SC131,55+,low,never,yes,yes
-SC132,55+,low,within_6_months,yes,no
-SC133,35-44,high,within_6_months,yes,no
-SC134,18-24,high,within_6_months,yes,no
-SC135,18-24,high,within_6_months,yes,no
-SC136,45-54,high,within_6_months,no,yes
-SC137,25-34,high,within_6_months,no,no
-SC138,25-34,high,within_6_months,no,no
-SC139,55+,high,within_6_months,yes,no
-SC140,35-44,moderate,within_6_months,yes,no
-SC141,35-44,moderate,within_6_months,yes,no
-SC142,18-24,moderate,within_6_months,no,yes
-SC143,45-54,moderate,6_to_12_months,no,no
-SC144,45-54,moderate,6_to_12_months,no,no
-SC145,25-34,moderate,6_to_12_months,no,no
-SC146,55+,moderate,6_to_12_months,no,no
-SC147,55+,low,6_to_12_months,yes,no
-SC148,35-44,low,6_to_12_months,yes,yes
-SC149,18-24,low,6_to_12_months,no,no
-SC150,18-24,low,6_to_12_months,no,no
-SC151,45-54,low,6_to_12_months,no,no
-SC152,25-34,low,6_to_12_months,no,no
-SC153,25-34,low,6_to_12_months,no,yes
-SC154,55+,high,over_12_months,yes,yes
-SC155,35-44,high,over_12_months,yes,yes
-SC156,35-44,high,over_12_months,yes,no
-SC157,18-24,high,over_12_months,yes,no
-SC158,45-54,high,over_12_months,yes,no
-SC159,45-54,high,over_12_months,no,yes
-SC160,25-34,high,over_12_months,no,yes
-SC161,55+,moderate,over_12_months,no,no
-SC162,55+,moderate,over_12_months,yes,no
-SC163,35-44,moderate,over_12_months,yes,no
-SC164,18-24,moderate,over_12_months,yes,no
-SC165,18-24,moderate,never,no,yes
-SC166,45-54,moderate,never,no,yes
-SC167,25-34,moderate,never,no,no
-SC168,25-34,low,never,no,no
-SC169,55+,low,never,no,no
-SC170,35-44,low,never,yes,no
-SC171,35-44,low,never,yes,yes
-SC172,18-24,low,never,no,yes
-SC173,45-54,low,never,no,no
-SC174,45-54,low,never,no,no
-SC175,25-34,high,never,no,no
-SC176,55+,high,within_6_months,no,no
-SC177,55+,high,within_6_months,yes,yes
-SC178,35-44,high,within_6_months,yes,no
-SC179,18-24,high,within_6_months,yes,no
-SC180,18-24,high,within_6_months,yes,no
-SC181,45-54,high,within_6_months,yes,no
-SC182,25-34,moderate,within_6_months,no,no
-SC183,25-34,moderate,within_6_months,no,yes
+SC001,6 months to 6 years,low,within_6_months,yes,yes
+SC002,6 years to 12 years,low,within_6_months,yes,yes
+SC003,12 to 18 years,low,within_6_months,yes,no
+SC004,18-24,moderate,within_6_months,yes,no
+SC005,25-34,moderate,within_6_months,yes,no
+SC006,35-44,moderate,6_to_12_months,yes,no
+SC007,45-54,high,6_to_12_months,yes,no
+SC008,55+,high,6_to_12_months,yes,no
+SC009,6 months to 6 years,high,6_to_12_months,no,no
+SC010,6 years to 12 years,low,6_to_12_months,no,yes
+SC011,12 to 18 years,low,over_12_months,no,yes
+SC012,18-24,low,over_12_months,no,yes
+SC013,25-34,moderate,over_12_months,no,no
+SC014,35-44,moderate,over_12_months,no,no
+SC015,45-54,moderate,over_12_months,yes,no
+SC016,55+,high,never,yes,no
+SC017,6 months to 6 years,high,never,yes,no
+SC018,6 years to 12 years,high,never,yes,no
+SC019,12 to 18 years,low,never,no,yes
+SC020,18-24,low,never,no,yes
+SC021,25-34,low,within_6_months,no,yes
+SC022,35-44,moderate,within_6_months,no,no
+SC023,45-54,moderate,within_6_months,no,no
+SC024,55+,moderate,within_6_months,no,no
+SC025,6 months to 6 years,high,within_6_months,no,no
+SC026,6 years to 12 years,high,6_to_12_months,no,no
+SC027,12 to 18 years,high,6_to_12_months,no,no
+SC028,18-24,low,6_to_12_months,no,yes
+SC029,25-34,low,6_to_12_months,yes,yes
+SC030,35-44,low,6_to_12_months,yes,yes
+SC031,45-54,moderate,over_12_months,yes,no
+SC032,55+,moderate,over_12_months,yes,no
+SC033,6 months to 6 years,moderate,over_12_months,yes,no
+SC034,6 years to 12 years,high,over_12_months,yes,no
+SC035,12 to 18 years,high,over_12_months,yes,no
+SC036,18-24,high,never,yes,no
+SC037,25-34,low,never,no,yes
+SC038,35-44,low,never,no,yes
+SC039,45-54,low,never,no,yes
+SC040,55+,moderate,never,no,no
+SC041,6 months to 6 years,moderate,within_6_months,no,no
+SC042,6 years to 12 years,moderate,within_6_months,yes,no
+SC043,12 to 18 years,high,within_6_months,yes,no
+SC044,18-24,high,within_6_months,yes,no
+SC045,25-34,high,within_6_months,yes,no
+SC046,35-44,low,6_to_12_months,no,yes
+SC047,45-54,low,6_to_12_months,no,yes
+SC048,55+,low,6_to_12_months,no,yes
+SC049,6 months to 6 years,moderate,6_to_12_months,no,no
+SC050,6 years to 12 years,moderate,6_to_12_months,no,no
+SC051,12 to 18 years,moderate,over_12_months,no,no
+SC052,18-24,high,over_12_months,no,no
+SC053,25-34,high,over_12_months,no,no
+SC054,35-44,high,over_12_months,no,no
+SC055,45-54,low,over_12_months,no,yes
+SC056,55+,low,never,yes,yes
+SC057,6 months to 6 years,low,never,yes,no
+SC058,6 years to 12 years,moderate,never,yes,no
+SC059,12 to 18 years,moderate,never,yes,no
+SC060,18-24,moderate,never,yes,no
+SC061,25-34,high,within_6_months,yes,no
+SC062,35-44,high,within_6_months,yes,no
+SC063,45-54,high,within_6_months,yes,no
+SC064,55+,low,within_6_months,no,yes
+SC065,6 months to 6 years,low,within_6_months,no,no
+SC066,6 years to 12 years,low,6_to_12_months,no,no
+SC067,12 to 18 years,moderate,6_to_12_months,no,no
+SC068,18-24,moderate,6_to_12_months,no,no
+SC069,25-34,moderate,6_to_12_months,yes,no
+SC070,35-44,high,6_to_12_months,yes,no
+SC071,45-54,high,over_12_months,yes,no
+SC072,55+,high,over_12_months,yes,no
+SC073,6 months to 6 years,low,over_12_months,no,yes
+SC074,6 years to 12 years,low,over_12_months,no,no
+SC075,12 to 18 years,low,over_12_months,no,no
+SC076,18-24,moderate,never,no,no
+SC077,25-34,moderate,never,no,no
+SC078,35-44,moderate,never,no,no
+SC079,45-54,high,never,no,no
+SC080,55+,high,never,no,no
+SC081,6 months to 6 years,high,within_6_months,no,no
+SC082,6 years to 12 years,low,within_6_months,no,yes
+SC083,12 to 18 years,low,within_6_months,yes,no
+SC084,18-24,low,within_6_months,yes,yes
+SC085,25-34,moderate,within_6_months,yes,no
+SC086,35-44,moderate,6_to_12_months,yes,no
+SC087,45-54,moderate,6_to_12_months,yes,no
+SC088,55+,high,6_to_12_months,yes,no
+SC089,6 months to 6 years,high,6_to_12_months,yes,no
+SC090,6 years to 12 years,high,6_to_12_months,yes,no
+SC091,12 to 18 years,low,over_12_months,no,yes
+SC092,18-24,low,over_12_months,no,yes
+SC093,25-34,low,over_12_months,no,yes
+SC094,35-44,moderate,over_12_months,no,no
+SC095,45-54,moderate,over_12_months,no,no
+SC096,55+,moderate,never,no,no
+SC097,6 months to 6 years,high,never,yes,no
+SC098,6 years to 12 years,high,never,yes,no
+SC099,12 to 18 years,high,never,yes,no
+SC100,18-24,low,never,no,yes
+SC101,25-34,low,within_6_months,no,yes
+SC102,35-44,low,within_6_months,no,yes
+SC103,45-54,moderate,within_6_months,no,no
+SC104,55+,moderate,within_6_months,no,no
+SC105,6 months to 6 years,moderate,within_6_months,no,no
+SC106,6 years to 12 years,high,6_to_12_months,no,no
+SC107,12 to 18 years,high,6_to_12_months,no,no
+SC108,18-24,high,6_to_12_months,no,no
+SC109,25-34,low,6_to_12_months,no,yes
+SC110,35-44,low,6_to_12_months,yes,yes
+SC111,45-54,low,over_12_months,yes,yes
+SC112,55+,moderate,over_12_months,yes,no
+SC113,6 months to 6 years,moderate,over_12_months,yes,no
+SC114,6 years to 12 years,moderate,over_12_months,yes,no
+SC115,12 to 18 years,high,over_12_months,yes,no
+SC116,18-24,high,never,yes,no
+SC117,25-34,high,never,yes,no
+SC118,35-44,low,never,no,yes
+SC119,45-54,low,never,no,yes
+SC120,55+,low,never,no,yes
+SC121,6 months to 6 years,moderate,within_6_months,no,no
+SC122,6 years to 12 years,moderate,within_6_months,no,no
+SC123,12 to 18 years,moderate,within_6_months,no,no
+SC124,18-24,high,within_6_months,yes,no
+SC125,25-34,high,within_6_months,yes,no
+SC126,35-44,high,6_to_12_months,yes,no
+SC127,45-54,low,6_to_12_months,no,yes
+SC128,55+,low,6_to_12_months,no,yes
+SC129,6 months to 6 years,low,6_to_12_months,no,no
+SC130,6 years to 12 years,moderate,6_to_12_months,no,no
+SC131,12 to 18 years,moderate,over_12_months,no,no
+SC132,18-24,moderate,over_12_months,no,no
+SC133,25-34,high,over_12_months,no,no
+SC134,35-44,high,over_12_months,no,no
+SC135,45-54,high,over_12_months,no,no
+SC136,55+,low,never,no,yes
+SC137,6 months to 6 years,low,never,yes,no
+SC138,6 years to 12 years,low,never,yes,no
+SC139,12 to 18 years,moderate,never,yes,no
+SC140,18-24,moderate,never,yes,no
+SC141,25-34,moderate,within_6_months,yes,no
+SC142,35-44,high,within_6_months,yes,no
+SC143,45-54,high,within_6_months,yes,no
+SC144,55+,high,within_6_months,yes,no
+SC145,6 months to 6 years,low,within_6_months,no,yes
+SC146,6 years to 12 years,low,6_to_12_months,no,no
+SC147,12 to 18 years,low,6_to_12_months,no,no
+SC148,18-24,moderate,6_to_12_months,no,no
+SC149,25-34,moderate,6_to_12_months,no,no
+SC150,35-44,moderate,6_to_12_months,no,no
+SC151,45-54,high,over_12_months,yes,no
+SC152,55+,high,over_12_months,yes,no
+SC153,6 months to 6 years,high,over_12_months,yes,no
+SC154,6 years to 12 years,low,over_12_months,no,yes
+SC155,12 to 18 years,low,over_12_months,no,no
+SC156,18-24,low,never,no,yes
+SC157,25-34,moderate,never,no,no
+SC158,35-44,moderate,never,no,no
+SC159,45-54,moderate,never,no,no
+SC160,55+,high,never,no,no
+SC161,6 months to 6 years,high,within_6_months,no,no
+SC162,6 years to 12 years,high,within_6_months,no,no
+SC163,12 to 18 years,low,within_6_months,no,yes
+SC164,18-24,low,within_6_months,yes,yes
+SC165,25-34,low,within_6_months,yes,yes
+SC166,35-44,moderate,6_to_12_months,yes,no
+SC167,45-54,moderate,6_to_12_months,yes,no
+SC168,55+,moderate,6_to_12_months,yes,no
+SC169,6 months to 6 years,high,6_to_12_months,yes,no
+SC170,6 years to 12 years,high,6_to_12_months,yes,no
+SC171,12 to 18 years,high,over_12_months,yes,no
+SC172,18-24,low,over_12_months,no,yes
+SC173,25-34,low,over_12_months,no,yes
+SC174,35-44,low,over_12_months,no,yes
+SC175,45-54,moderate,over_12_months,no,no
+SC176,55+,moderate,never,no,no
+SC177,6 months to 6 years,moderate,never,no,no
+SC178,6 years to 12 years,high,never,yes,no
+SC179,12 to 18 years,high,never,yes,no
+SC180,18-24,high,never,yes,no
+SC181,25-34,low,within_6_months,no,yes
+SC182,35-44,low,within_6_months,no,yes
+SC183,45-54,low,within_6_months,no,yes
 SC184,55+,moderate,within_6_months,no,no
-SC185,35-44,moderate,within_6_months,yes,no
-SC186,35-44,moderate,within_6_months,yes,no
-SC187,18-24,moderate,6_to_12_months,yes,no
-SC188,45-54,moderate,6_to_12_months,no,no
-SC189,45-54,low,6_to_12_months,no,yes
-SC190,25-34,low,6_to_12_months,no,no
-SC191,55+,low,6_to_12_months,no,no
-SC192,55+,low,6_to_12_months,no,no
-SC193,35-44,low,6_to_12_months,yes,no
-SC194,18-24,low,6_to_12_months,yes,no
-SC195,18-24,low,6_to_12_months,no,yes
-SC196,45-54,high,6_to_12_months,yes,no
-SC197,25-34,high,6_to_12_months,no,no
-SC198,25-34,high,over_12_months,no,no
-SC199,55+,high,over_12_months,no,no
-SC200,35-44,high,over_12_months,yes,yes
-SC201,35-44,high,over_12_months,yes,yes
-SC202,18-24,high,over_12_months,yes,yes
-SC203,45-54,moderate,over_12_months,yes,no
-SC204,45-54,moderate,over_12_months,no,no
-SC205,25-34,moderate,over_12_months,no,no
-SC206,55+,moderate,over_12_months,no,yes
-SC207,55+,moderate,over_12_months,no,yes
-SC208,35-44,moderate,over_12_months,yes,no
-SC209,18-24,moderate,never,yes,no
-SC210,18-24,low,never,no,no
-SC211,45-54,low,never,no,no
-SC212,25-34,low,never,no,yes
-SC213,25-34,low,never,no,yes
-SC214,55+,low,never,no,no
-SC215,35-44,low,never,no,no
-SC216,35-44,low,never,yes,no
-SC217,18-24,high,never,yes,no
-SC218,45-54,high,never,yes,yes
-SC219,45-54,high,never,yes,yes
-SC220,25-34,high,within_6_months,no,no
-SC221,55+,high,within_6_months,no,no
-SC222,55+,high,within_6_months,no,no
-SC223,35-44,high,within_6_months,no,no
-SC224,18-24,moderate,within_6_months,yes,yes
-SC225,18-24,moderate,within_6_months,yes,no
-SC226,45-54,moderate,within_6_months,yes,no
-SC227,25-34,moderate,within_6_months,no,no
-SC228,25-34,moderate,within_6_months,no,no
-SC229,55+,moderate,within_6_months,no,no
-SC230,35-44,moderate,within_6_months,no,yes
-SC231,35-44,low,6_to_12_months,yes,no
-SC232,18-24,low,6_to_12_months,yes,no
-SC233,45-54,low,6_to_12_months,no,no
-SC234,45-54,low,6_to_12_months,no,no
-SC235,25-34,low,6_to_12_months,no,no
-SC236,55+,low,6_to_12_months,no,yes
-SC237,55+,low,6_to_12_months,no,no
-SC238,35-44,high,6_to_12_months,no,no
-SC239,18-24,high,6_to_12_months,yes,no
-SC240,18-24,high,6_to_12_months,yes,no
-SC241,45-54,high,6_to_12_months,yes,no
-SC242,25-34,high,over_12_months,yes,yes
-SC243,25-34,high,over_12_months,no,yes
-SC244,55+,high,over_12_months,no,no
-SC245,35-44,moderate,over_12_months,no,no
-SC246,35-44,moderate,over_12_months,no,no
-SC247,18-24,moderate,over_12_months,yes,no
-SC248,45-54,moderate,over_12_months,yes,yes
-SC249,45-54,moderate,over_12_months,yes,yes
-SC250,25-34,moderate,over_12_months,no,no
-SC251,55+,moderate,over_12_months,no,no
-SC252,55+,low,over_12_months,no,no
-SC253,35-44,low,never,no,yes
-SC254,18-24,low,never,yes,yes
-SC255,18-24,low,never,yes,yes
-SC256,45-54,low,never,no,no
-SC257,25-34,low,never,no,no
-SC258,25-34,low,never,no,no
-SC259,55+,high,never,no,yes
-SC260,35-44,high,never,no,yes
-SC261,35-44,high,never,no,no
-SC262,18-24,high,never,yes,no
-SC263,45-54,high,never,yes,no
-SC264,45-54,high,within_6_months,yes,no
-SC265,25-34,high,within_6_months,yes,yes
-SC266,55+,moderate,within_6_months,no,no
-SC267,55+,moderate,within_6_months,no,no
-SC268,35-44,moderate,within_6_months,no,no
-SC269,18-24,moderate,within_6_months,no,no
-SC270,18-24,moderate,within_6_months,yes,no
-SC271,45-54,moderate,within_6_months,yes,yes
-SC272,25-34,moderate,within_6_months,yes,no
-SC273,25-34,low,within_6_months,no,no
-SC274,55+,low,within_6_months,no,no
-SC275,35-44,low,6_to_12_months,no,no
-SC276,35-44,low,6_to_12_months,no,no
-SC277,18-24,low,6_to_12_months,yes,yes
-SC278,45-54,low,6_to_12_months,yes,no
-SC279,45-54,low,6_to_12_months,no,no
-SC280,25-34,high,6_to_12_months,yes,no
-SC281,55+,high,6_to_12_months,yes,no
-SC282,55+,high,6_to_12_months,no,no
-SC283,35-44,high,6_to_12_months,no,yes
-SC284,18-24,high,6_to_12_months,no,no
-SC285,18-24,high,6_to_12_months,yes,no
-SC286,45-54,high,over_12_months,yes,no
-SC287,25-34,moderate,over_12_months,yes,no
-SC288,25-34,moderate,over_12_months,no,no
-SC289,55+,moderate,over_12_months,no,yes
-SC290,35-44,moderate,over_12_months,no,yes
-SC291,35-44,moderate,over_12_months,no,no
+SC185,6 months to 6 years,moderate,within_6_months,no,no
+SC186,6 years to 12 years,moderate,6_to_12_months,no,no
+SC187,12 to 18 years,high,6_to_12_months,no,no
+SC188,18-24,high,6_to_12_months,no,no
+SC189,25-34,high,6_to_12_months,no,no
+SC190,35-44,low,6_to_12_months,no,yes
+SC191,45-54,low,over_12_months,no,yes
+SC192,55+,low,over_12_months,yes,yes
+SC193,6 months to 6 years,moderate,over_12_months,yes,no
+SC194,6 years to 12 years,moderate,over_12_months,yes,no
+SC195,12 to 18 years,moderate,over_12_months,yes,no
+SC196,18-24,high,never,yes,no
+SC197,25-34,high,never,yes,no
+SC198,35-44,high,never,yes,no
+SC199,45-54,low,never,no,yes
+SC200,55+,low,never,no,yes
+SC201,6 months to 6 years,low,within_6_months,no,no
+SC202,6 years to 12 years,moderate,within_6_months,no,no
+SC203,12 to 18 years,moderate,within_6_months,no,no
+SC204,18-24,moderate,within_6_months,no,no
+SC205,25-34,high,within_6_months,yes,no
+SC206,35-44,high,6_to_12_months,yes,no
+SC207,45-54,high,6_to_12_months,yes,no
+SC208,55+,low,6_to_12_months,no,yes
+SC209,6 months to 6 years,low,6_to_12_months,no,no
+SC210,6 years to 12 years,low,6_to_12_months,no,no
+SC211,12 to 18 years,moderate,over_12_months,no,no
+SC212,18-24,moderate,over_12_months,no,no
+SC213,25-34,moderate,over_12_months,no,no
+SC214,35-44,high,over_12_months,no,no
+SC215,45-54,high,over_12_months,no,no
+SC216,55+,high,never,no,no
+SC217,6 months to 6 years,low,never,no,yes
+SC218,6 years to 12 years,low,never,yes,no
+SC219,12 to 18 years,low,never,yes,no
+SC220,18-24,moderate,never,yes,no
+SC221,25-34,moderate,within_6_months,yes,no
+SC222,35-44,moderate,within_6_months,yes,no
+SC223,45-54,high,within_6_months,yes,no
+SC224,55+,high,within_6_months,yes,no
+SC225,6 months to 6 years,high,within_6_months,yes,no
+SC226,6 years to 12 years,low,6_to_12_months,no,yes
+SC227,12 to 18 years,low,6_to_12_months,no,no
+SC228,18-24,low,6_to_12_months,no,yes
+SC229,25-34,moderate,6_to_12_months,no,no
+SC230,35-44,moderate,6_to_12_months,no,no
+SC231,45-54,moderate,over_12_months,no,no
+SC232,55+,high,over_12_months,yes,no
+SC233,6 months to 6 years,high,over_12_months,yes,no
+SC234,6 years to 12 years,high,over_12_months,yes,no
+SC235,12 to 18 years,low,over_12_months,no,yes
+SC236,18-24,low,never,no,yes
+SC237,25-34,low,never,no,yes
+SC238,35-44,moderate,never,no,no
+SC239,45-54,moderate,never,no,no
+SC240,55+,moderate,never,no,no
+SC241,6 months to 6 years,high,within_6_months,no,no
+SC242,6 years to 12 years,high,within_6_months,no,no
+SC243,12 to 18 years,high,within_6_months,no,no
+SC244,18-24,low,within_6_months,no,yes
+SC245,25-34,low,within_6_months,no,yes
+SC246,35-44,low,6_to_12_months,yes,yes
+SC247,45-54,moderate,6_to_12_months,yes,no
+SC248,55+,moderate,6_to_12_months,yes,no
+SC249,6 months to 6 years,moderate,6_to_12_months,yes,no
+SC250,6 years to 12 years,high,6_to_12_months,yes,no
+SC251,12 to 18 years,high,over_12_months,yes,no
+SC252,18-24,high,over_12_months,yes,no
+SC253,25-34,low,over_12_months,no,yes
+SC254,35-44,low,over_12_months,no,yes
+SC255,45-54,low,over_12_months,no,yes
+SC256,55+,moderate,never,no,no
+SC257,6 months to 6 years,moderate,never,no,no
+SC258,6 years to 12 years,moderate,never,no,no
+SC259,12 to 18 years,high,never,yes,no
+SC260,18-24,high,never,yes,no
+SC261,25-34,high,within_6_months,yes,no
+SC262,35-44,low,within_6_months,yes,yes
+SC263,45-54,low,within_6_months,no,yes
+SC264,55+,low,within_6_months,no,yes
+SC265,6 months to 6 years,moderate,within_6_months,no,no
+SC266,6 years to 12 years,moderate,6_to_12_months,no,no
+SC267,12 to 18 years,moderate,6_to_12_months,no,no
+SC268,18-24,high,6_to_12_months,no,no
+SC269,25-34,high,6_to_12_months,no,no
+SC270,35-44,high,6_to_12_months,no,no
+SC271,45-54,low,over_12_months,no,yes
+SC272,55+,low,over_12_months,no,yes
+SC273,6 months to 6 years,low,over_12_months,yes,no
+SC274,6 years to 12 years,moderate,over_12_months,yes,no
+SC275,12 to 18 years,moderate,over_12_months,yes,no
+SC276,18-24,moderate,never,yes,no
+SC277,25-34,high,never,yes,no
+SC278,35-44,high,never,yes,no
+SC279,45-54,high,never,yes,no
+SC280,55+,low,never,no,yes
+SC281,6 months to 6 years,low,within_6_months,no,no
+SC282,6 years to 12 years,low,within_6_months,no,no
+SC283,12 to 18 years,moderate,within_6_months,no,no
+SC284,18-24,moderate,within_6_months,no,no
+SC285,25-34,moderate,within_6_months,no,no
+SC286,35-44,high,6_to_12_months,yes,no
+SC287,45-54,high,6_to_12_months,yes,no
+SC288,55+,high,6_to_12_months,yes,no
+SC289,6 months to 6 years,low,6_to_12_months,no,yes
+SC290,6 years to 12 years,low,6_to_12_months,no,no
+SC291,12 to 18 years,low,over_12_months,no,no
 SC292,18-24,moderate,over_12_months,no,no
-SC293,45-54,moderate,over_12_months,yes,no
-SC294,45-54,low,over_12_months,yes,no
-SC295,25-34,low,over_12_months,no,yes
-SC296,55+,low,over_12_months,no,yes
-SC297,55+,low,never,no,no
-SC298,35-44,low,never,no,no
-SC299,18-24,low,never,no,no
+SC293,25-34,moderate,over_12_months,no,no
+SC294,35-44,moderate,over_12_months,no,no
+SC295,45-54,high,over_12_months,no,no
+SC296,55+,high,never,no,no
+SC297,6 months to 6 years,high,never,no,no
+SC298,6 years to 12 years,low,never,no,yes
+SC299,12 to 18 years,low,never,no,no
 SC300,18-24,low,never,yes,yes
