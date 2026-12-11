@@ -49,7 +49,9 @@ function drawBarChart(selector, rows, labelKey, valueKey) {
   const svg=d3.select(host).append("svg").attr("class","chart-svg").attr("viewBox","0 0 "+width+" "+height);
   const x=d3.scaleBand().domain(rows.map(d=>d[labelKey])).range([margin.left,width-margin.right]).padding(.25);
   const y=d3.scaleLinear().domain([0,100]).range([height-margin.bottom,margin.top]);
-  svg.append("g").attr("class","axis").attr("transform","translate(0,"+(height-margin.bottom)+")").call(d3.axisBottom(x));
+  const shortAgeLabels={"6 months to 6 years":"6 mo–6 yr","6 years to 12 years":"6–12 yr","12 to 18 years":"12–18 yr"};
+  svg.append("g").attr("class","axis").attr("transform","translate(0,"+(height-margin.bottom)+")").call(d3.axisBottom(x).tickFormat(d=>shortAgeLabels[d]||d));
+  if(labelKey==="age_group"){svg.selectAll(".axis text").filter((d)=>!!shortAgeLabels[d]).attr("text-anchor","end").attr("transform","rotate(-22)").attr("dx","-0.5em").attr("dy","0.15em");}
   svg.append("g").attr("class","axis").attr("transform","translate("+margin.left+",0)").call(d3.axisLeft(y).ticks(5).tickFormat(d=>d+"%"));
   svg.selectAll(".bar").data(rows).join("rect").attr("class","bar").attr("x",d=>x(d[labelKey])).attr("y",d=>y(+d[valueKey])).attr("width",x.bandwidth()).attr("height",d=>y(0)-y(+d[valueKey])).append("title").text(d=>d[labelKey]+": "+d[valueKey]+"% (n="+d.sample_size+")");
 }
