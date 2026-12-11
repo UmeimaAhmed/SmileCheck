@@ -1,4 +1,4 @@
-# SmileCheck Your Digital Oral Health Prototype
+# SmileCheck — Digital Oral Health Prototype
 
 SmileCheck is a browser-based educational digital-health prototype demonstrating an input → inference → output/visualisation workflow.
 
@@ -21,69 +21,135 @@ The assessment score is educational only. It is not a diagnosis, validated clini
 - `tests/test_api.py`: API tests
 - `omarchy-plugin/`: desktop launcher integration scripts and documentation
 
-## Run on macOS (clone from GitHub)
+## Run on Windows (clone from GitHub)
 
-These instructions download the project directly from GitHub using Terminal.
+These instructions use **Windows PowerShell** and download the project directly from GitHub.
 
-1. Open **Terminal**. You can press **Command (⌘) + Space**, type `Terminal`, and press **Enter**.
-2. Check that Git is installed:
-   ```bash
+### 1. Install the prerequisites
+1. Install **Git for Windows** from [https://git-scm.com/download/win](https://git-scm.com/download/win). During setup, the default options are suitable for this project.
+2. Install **Python 3.10 or newer** from [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/). In the installer, select **Add python.exe to PATH** if that option is shown.
+3. Open a new PowerShell window. Check the installations:
+   ```powershell
    git --version
+   py --version
    ```
-   If macOS offers to install Command Line Developer Tools, choose **Install** and wait for it to finish. Then run `git --version` again.
-3. Clone the repository. Copy and run this command exactly:
-   ```bash
+   If the `py` command is unavailable, try `python --version`. If neither command works, reopen the installer and ensure Python is installed and added to PATH.
+
+### 2. Clone the repository
+1. Open **PowerShell** (press the Windows key, type `PowerShell`, and open it).
+2. Run:
+   ```powershell
    git clone https://github.com/UmeimaAhmed/SmileCheck.git
    ```
-   Do not enter the URL on its own; it must follow the `git clone` command.
-4. Move into the downloaded project folder:
-   ```bash
+3. Enter the project folder:
+   ```powershell
    cd SmileCheck
    ```
-5. Check that the project files are present:
-   ```bash
-   ls
+4. Check the files:
+   ```powershell
+   dir
    ```
-   You should see files such as `main.py`, `requirements.txt`, and the `static`, `data`, and `tests` folders.
-6. Check that Python 3 is available:
-   ```bash
-   python3 --version
-   ```
-   Use Python 3.10 or newer.
-7. Create and activate a virtual environment:
-   ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate
-   ```
-8. Install the project dependencies:
-   ```bash
-   python -m pip install -r requirements.txt
-   ```
-9. Start the SmileCheck server:
-   ```bash
-   python -m uvicorn main:app --reload
-   ```
-10. Open your browser and visit **http://127.0.0.1:8000**.
+   You should see `main.py`, `requirements.txt`, and the `static`, `data`, and `tests` folders.
 
-Keep Terminal open while using the app. To stop the server, return to Terminal and press **Control + C**.
+### 3. Create a virtual environment and install dependencies
+Use the Python launcher:
+```powershell
+py -3 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
 
-### Check that it is working
+If PowerShell blocks activation with an execution-policy message, run this command in the same PowerShell window:
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+Then activate the environment again:
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+This changes the policy only for the current PowerShell session.
+
+If `py` is unavailable but `python` works, use `python -m venv .venv` instead of the first command.
+
+### 4. Start SmileCheck
+With the virtual environment active, run:
+```powershell
+python -m uvicorn main:app --reload
+```
+Keep this PowerShell window open while using the app. Open a browser and visit **http://127.0.0.1:8000**.
+
+To stop the server, return to PowerShell and press **Ctrl + C**.
+
+### 5. Check that it is working
 - Website: http://127.0.0.1:8000
 - API health: http://127.0.0.1:8000/api/health
 - API documentation: http://127.0.0.1:8000/docs
 - Dashboard data: http://127.0.0.1:8000/api/stats
 
 ### Get later updates
-After the first clone, open Terminal and run:
-```bash
+After the first clone, open PowerShell and run:
+```powershell
 cd SmileCheck
 git pull
 ```
-If you open a new Terminal window, first use `cd SmileCheck` to enter the project folder. If you have an active server, stop it with **Control + C** before updating.
+If the server is running, stop it with **Ctrl + C** before updating. Then activate the environment and start the server again:
+```powershell
+.\.venv\Scripts\Activate.ps1
+python -m uvicorn main:app --reload
+```
+
+## Run on macOS (clone from GitHub)
+
+These instructions use Terminal.
+
+1. Open **Terminal**. Press **Command (⌘) + Space**, type `Terminal`, and press **Enter**.
+2. Check that Git is installed:
+   ```bash
+   git --version
+   ```
+   If macOS offers to install Command Line Developer Tools, choose **Install** and wait for it to finish. Then run `git --version` again.
+3. Clone the repository:
+   ```bash
+   git clone https://github.com/UmeimaAhmed/SmileCheck.git
+   ```
+4. Enter the project folder:
+   ```bash
+   cd SmileCheck
+   ```
+5. Check that Python 3 is available:
+   ```bash
+   python3 --version
+   ```
+   Use Python 3.10 or newer.
+6. Create and activate a virtual environment:
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+7. Install dependencies:
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
+8. Start the server:
+   ```bash
+   python -m uvicorn main:app --reload
+   ```
+9. Open **http://127.0.0.1:8000** in your browser.
+
+Keep Terminal open while using the app. Stop the server with **Control + C**.
+
+### Get later updates
+```bash
+cd SmileCheck
+git pull
+source .venv/bin/activate
+python -m uvicorn main:app --reload
+```
+Stop the server with **Control + C** before pulling updates.
 
 ## Run on ChromeOS
 1. Enable Settings → Advanced → Developers → Linux development environment.
-2. Open Linux Terminal and enter the extracted project directory.
+2. Open Linux Terminal and enter the project directory.
 3. Run:
    ```bash
    python3 -m venv .venv
